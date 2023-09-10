@@ -1,0 +1,6 @@
+## 2023-09-10
+
+- Backend should use cors() to accept requests
+- Frontend `/constants` should use `http://localhost:3000` for `API_URL`
+- Fixed storybook bug with router not existing for components that need it. Followed [source](https://storybook.js.org/addons/storybook-addon-react-router-v6)
+- Working on feature branch for home page, to list cards of all the relevant roles
