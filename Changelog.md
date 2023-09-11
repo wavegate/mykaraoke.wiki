@@ -6,3 +6,4 @@
 - Working on feature branch for home page, to list cards of all the relevant roles
 - Added roles page + routing, with basic search bar
 - Customizing AnimatedPage with an optional prop so that `position: absolute` is optional, to let my page expand the full width.
+- Creating custom reusable dropdown menu for various role filtering options like category, education level, and location.
